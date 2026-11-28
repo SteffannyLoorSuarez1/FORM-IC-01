@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+
+% Idioma y codificación
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+
+% Formato del documento
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{csquotes}
+
+\usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
+\addbibresource{referencias/referencias.bib}
+
+\usepackage[hidelinks]{hyperref}
+
+\title{Migración de un sistema monolítico hacia microservicios mediante el patrón Parallel Run: caso Zalando}
+\author{}
+\date{Noviembre de 2026}
+
+\begin{document}
+
+\maketitle
+
+\input{secciones/02-analisis}
+
+\newpage
+\printbibliography[title={Referencias}]
+
+\end{document}
