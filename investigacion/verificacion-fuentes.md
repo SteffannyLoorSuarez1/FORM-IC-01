@@ -29,4 +29,37 @@
 ## Observaciones
 
 El número 85 corresponde al identificador del artículo
-y no a un número de página.s
+y no a un número de página.
+
+## Verificación del 28 de noviembre de 2026
+
+### Fuente 3 - Artículo científico
+
+- Acceso: abierto.
+- Autores: Ruoyu Su, Xiaozhou Li y Davide Taibi.
+- Título: From Microservice to Monolith: A Multivocal Literature Review.
+- Revista: Electronics.
+- Año: 2024.
+- Fecha de publicación: 11 de abril de 2024.
+- Volumen: 13.
+- Número: 8.
+- Número de artículo: 1452.
+- Extensión: 16 páginas.
+- DOI: 10.3390/electronics13081452.
+- URL: https://doi.org/10.3390/electronics13081452
+- Fecha de consulta: 28 de noviembre de 2026.
+- Tipo de fuente: artículo científico de revisión.
+- Pertinencia: permite analizar las limitaciones de los microservicios y los factores que deben considerarse antes de adoptar esta arquitectura.
+
+### Fuente 4 - Información corporativa
+
+- Autor institucional: Zalando SE.
+- Título: Key Figures 2021.
+- Periodo de los datos: 2021.
+- URL: https://corporate.zalando.com/en/investor-relations/key-figures-2021
+- Fecha de consulta: 28 de noviembre de 2026.
+- Tipo de fuente: información corporativa oficial.
+- Verificación: cifras contrastadas con la tabla de indicadores publicada en el sitio corporativo oficial de Zalando.
+- Pertinencia: permite contextualizar la escala de operaciones de Zalando durante el periodo del caso estudiado.
+
+Los datos empresariales corresponden a Zalando en general y no exclusivamente al microservicio Returns.

@@ -1,0 +1,51 @@
+\section{Descripción del caso}
+
+Zalando es una empresa de comercio electrónico 
+dedicada a la venta de productos de moda. En 2021, 
+su equipo de desarrollo documentó la separación de la lógica
+de devoluciones de una aplicación monolítica de alto tráfico para 
+convertirla en un microservicio denominado \textit{Returns}, encargado 
+de gestionar las devoluciones de los artículos adquiridos por los clientes \cite{sabzevari2021parallel}.
+Durante 2021 la empresa registró 48,5 millones de clientes
+activos y 252,2 millones de pedidos, lo que permite dimensionar
+la escala de sus operaciones \cite{zalando2021figures}.
+
+\section{Motivación del cambio arquitectónico}
+
+Zalando buscaba unificar la experiencia de sus
+clientes entre sus plataformas. Sin embargo, parte
+del código antiguo carecía de pruebas y la criticidad
+de la aplicación impedía detener su funcionamiento.
+Por ello, el equipo recurrió al patrón \textit{Parallel Run}, ejecutando 
+ambas implementaciones para comprobar que sus respuestas fueran equivalentes \cite{sabzevari2021parallel}.
+Esta estrategia coincide con lo expuesto por Ayas et al. \cite{ayas2023migration},
+quienes identifican la migración hacia microservicios como un proceso iterativo que requiere planificación
+tanto técnica como organizacional.
+
+\section{Beneficios obtenidos}
+
+La ejecución paralela permitió verificar el funcionamiento
+del nuevo microservicio con solicitudes reales sin sustituir
+inmediatamente al monolito. Además mediante Skipper el
+equipo pudo realizar la transición por endpoints y revertir
+los cambios sin efectuar otro despliegue. Al finalizar la
+migración se eliminaron aproximadamente 700 líneas de
+código y 1300 líneas de pruebas correspondientes al
+mecanismo temporal de comparación \cite{sabzevari2021parallel}.
+
+\section{Desafíos y soluciones}
+
+Una de las dificultades encontradas fue comprobar que ambas
+implementaciones produjeran respuestas equivalentes.
+Para resolverlo el equipo realizó comparaciones asíncronas
+y monitoreó los resultados mediante Prometheus y Grafana.
+Sin embargo, repetir las solicitudes se podía aumentar la
+carga y provocar efectos secundarios en operaciones no
+idempotentes \cite{sabzevari2021parallel}.
+
+Por otra parte, Su et al. \cite{su2024monolith} identificaron
+cuatro casos de retorno a arquitecturas monolíticas siendo
+el costo el problema más frecuente. Lo cual permite reconocer
+que la adopción de microservicios debe responder a las
+necesidades del sistema y no únicamente a las tendencias
+tecnológicas.
