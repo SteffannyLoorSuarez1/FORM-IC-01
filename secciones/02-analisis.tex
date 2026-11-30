@@ -8,11 +8,11 @@ convertirla en un microservicio denominado \textit{Returns}, encargado
 de gestionar las devoluciones de los artículos adquiridos por los clientes \cite{sabzevari2021parallel}.
 Durante 2021 la empresa registró 48,5 millones de clientes
 activos y 252,2 millones de pedidos, lo que permite dimensionar
-la escala de sus operaciones \cite{zalando2021figures}.
+la escala general de sus operaciones \cite{zalando2021figures}.
 
 \section{Motivación del cambio arquitectónico}
 
-Zalando buscaba unificar la experiencia de sus
+Zalando ya usaba microservicios y buscaba separar la lógica de devoluciones para unificar la experiencia de sus
 clientes entre sus plataformas. Sin embargo, parte
 del código antiguo carecía de pruebas y la criticidad
 de la aplicación impedía detener su funcionamiento.
@@ -39,7 +39,7 @@ Una de las dificultades encontradas fue comprobar que ambas
 implementaciones produjeran respuestas equivalentes.
 Para resolverlo el equipo realizó comparaciones asíncronas
 y monitoreó los resultados mediante Prometheus y Grafana.
-Sin embargo, repetir las solicitudes se podía aumentar la
+Sin embargo, repetir las solicitudes se podría aumentar la
 carga y provocar efectos secundarios en operaciones no
 idempotentes \cite{sabzevari2021parallel}.
 
@@ -49,3 +49,17 @@ el costo el problema más frecuente. Lo cual permite reconocer
 que la adopción de microservicios debe responder a las
 necesidades del sistema y no únicamente a las tendencias
 tecnológicas.
+\section{Aplicación al PFC}
+
+Actualmente, nuestro PFC (Sistema de Registro de Eventos Interculturales - SREI)
+cuenta con una aplicación web desarrollada con Angular y Spring Boot, en la cual estamos
+integrando microservicios de manera gradual. Del caso de
+Zalando se podría adoptar la separación progresiva de funcionalidades
+y la comparación de respuestas entre las implementaciones
+para comprobar que el sistema continúe funcionando
+correctamente. También se incorporaría el monitoreo de los
+servicios para identificar posibles fallos durante la
+transición. Sin embargo por el momento no utilizaría
+Skipper ni implementaría completamente el patrón
+\textit{Parallel Run}, debido a que la escala de nuestro
+proyecto no requiere ese nivel de complejidad.

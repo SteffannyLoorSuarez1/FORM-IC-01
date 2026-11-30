@@ -13,20 +13,76 @@
 
 \usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
 \addbibresource{referencias/referencias.bib}
-
+\DefineBibliographyStrings{spanish}{
+  artno = {artículo}
+}
+\DeclareFieldFormat[online]{urldate}{\mkbibparens{Consultado: #1}}
 \usepackage[hidelinks]{hyperref}
-
-\title{Migración de un sistema monolítico hacia microservicios mediante el patrón Parallel Run: caso Zalando}
-\author{}
-\date{Noviembre de 2026}
 
 \begin{document}
 
-\maketitle
+\begin{titlepage}
+    \centering
+
+    {\Large\textbf{UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}\par}
+
+    \vspace{0.5cm}
+
+    {\large Facultad de Ciencias de la Computación\par}
+    {\large Carrera de Software\par}
+
+    \vspace{1.5cm}
+
+    {\Large\textbf{Aplicaciones Distribuidas}\par}
+
+    \vspace{0.8cm}
+
+    {\large FORM-IC-01 -- Investigación individual\par}
+
+    \vspace{1cm}
+
+    {\Large\textbf{Migración de un sistema monolítico hacia
+    microservicios mediante el patrón Parallel Run:
+    caso Zalando}\par}
+
+    \vspace{1.5cm}
+
+    \textbf{Estudiante:}\\
+    Steffanny del Rocío Loor Suárez
+
+    \vspace{0.5cm}
+
+    \textbf{Docente:}\\
+    Gleiston Cicerón Guerrero Ulloa
+
+    \vspace{0.5cm}
+
+    \textbf{Curso y paralelo:}\\
+    Séptimo semestre -- "B"
+
+    \vspace{0.8cm}
+
+    \textbf{Repositorio de GitHub:}\\
+    {\small\url{https://github.com/SteffannyLoorSuarez1/FORM-IC-01}}
+
+    \vfill
+
+    Quevedo -- Ecuador\\
+    29 de noviembre de 2026\\
+    Periodo: SPA 2026-2027
+
+\end{titlepage}
+
+\setcounter{page}{1}
 
 \input{secciones/02-analisis}
 
-\newpage
+\clearpage
+
+\input{secciones/03-evidencias}
+
+\clearpage
+
 \printbibliography[title={Referencias}]
 
 \end{document}

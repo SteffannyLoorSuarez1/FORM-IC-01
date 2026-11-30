@@ -93,3 +93,13 @@ Observaciones:
 - Las cifras permiten conocer la escala de operaciones de Zalando durante el año del caso estudiado.
 - No representan exclusivamente el tráfico del servicio Returns.
 - Parte de los datos de visitas se estimó mediante un método estadístico debido los cambios en la gestión del consentimiento relacionados con el GDPR.
+## Notas de lectura - 29 de noviembre de 2026
+
+### Rappi como ejemplo de microservicios
+
+- Rappi comenzó con una aplicación monolítica.
+- Posteriormente adoptó una arquitectura de microservicios.
+- Los microservicios se organizaron por unidades de negocio y países.
+- Utilizó Elasticsearch para el catálogo y las búsquedas.
+- Compartir un mismo clúster entre varios microservicios provocaba problemas de rendimiento y podía afectar a otros servicios.
+- Este caso permite reconocer que separar funcionalidades no garantiza por sí solo la independencia entre servicios.

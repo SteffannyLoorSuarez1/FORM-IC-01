@@ -63,3 +63,16 @@ y no a un número de página.
 - Pertinencia: permite contextualizar la escala de operaciones de Zalando durante el periodo del caso estudiado.
 
 Los datos empresariales corresponden a Zalando en general y no exclusivamente al microservicio Returns.
+
+## Verificación del 29 de noviembre de 2026
+
+### Fuente 5 - Caso empresarial complementario
+
+- Autor institucional: Amazon Web Services (AWS).
+- Título: Rappi Improves Efficiency, Stability, and Speed with Amazon DocumentDB (with MongoDB compatibility).
+- Año: 2020.
+- URL: https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/product-categories/databases/case-studies/retail/rappi-documentdb-performance-case-study.pdf
+- Fecha de consulta: 29 de noviembre de 2026.
+- Tipo de fuente: caso de estudio empresarial.
+- Verificación: datos contrastados con el documento original de AWS.
+- Pertinencia: permite respaldar el ejemplo de Rappi como un sistema que evolucionó de una arquitectura monolítica hacia microservicios.

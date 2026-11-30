@@ -11,6 +11,7 @@ Analizar un caso real de migración hacia microservicios, identificando sus moti
 ## Estructura del repositorio
 
 - main.tex: documento principal.
+- `main.pdf`: informe compilado.
 - secciones/: contenido del informe.
 - referencias/: bibliografía en formato BibTeX.
 - investigacion/: notas de lectura y verificación de fuentes.
@@ -21,8 +22,8 @@ Analizar un caso real de migración hacia microservicios, identificando sus moti
 - Distribución LaTeX (MiKTeX o TeX Live).
 - pdfLaTeX.
 - Biber.
-- Paquetes babel, geometry, graphicx, booktabs,
-  csquotes, biblatex e hyperref.
+- Paquetes LaTeX: inputenc, fontenc, babel (español),geometry, graphicx, booktabs, csquotes, biblatex, biblatex-ieee e hyperref.
+
 
 ## Compilación
 
@@ -36,3 +37,4 @@ pdflatex main.tex
 ```
 
 El documento resultante se genera como main.pdf.
+La compilación se realizó en Windows 11 utilizando MiKTeX, pdfLaTeX y Biber. Las referencias bibliográficas se presentan en estilo IEEE.
